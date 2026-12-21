@@ -3,7 +3,7 @@
 **Challenge:** 14 Days AI Agents Challenge  
 **Date:** 21 December 2026
 
-## 1. What is an AI Agent?
+# 1. What is an AI Agent?
 
 An AI Agent is an intelligent system that uses an LLM, tools and decision-making to achieve a specific goal.
 
